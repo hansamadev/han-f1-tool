@@ -1,0 +1,42 @@
+[
+  {
+    "id": "car_high_downforce",
+    "name": "High Downforce Setup",
+    "cornering": 0.98,
+    "straightSpeed": 0.65,
+    "tireDegradationRate": 0.90,
+    "stability": 0.90
+  },
+  {
+    "id": "car_balanced",
+    "name": "Balanced Performance Setup",
+    "cornering": 0.85,
+    "straightSpeed": 0.85,
+    "tireDegradationRate": 0.95,
+    "stability": 0.92
+  },
+  {
+    "id": "car_high_speed",
+    "name": "High Speed Setup",
+    "cornering": 0.50,
+    "straightSpeed": 0.98,
+    "tireDegradationRate": 1.15,
+    "stability": 0.85
+  },
+  {
+    "id": "car_tire_saver",
+    "name": "Tire-Saving Setup",
+    "cornering": 0.80,
+    "straightSpeed": 0.80,
+    "tireDegradationRate": 0.75,
+    "stability": 0.95
+  },
+  {
+    "id": "car_unstable_rocket",
+    "name": "High Risk / High Yield Setup",
+    "cornering": 0.60,
+    "straightSpeed": 0.95,
+    "tireDegradationRate": 1.20,
+    "stability": 0.75
+  }
+]

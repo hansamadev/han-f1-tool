@@ -1,0 +1,42 @@
+[
+  {
+    "id": "driver_aggressive",
+    "name": "Aggressive Style",
+    "consistency": 0.70,
+    "aggression": 0.95,
+    "tireManagement": 0.60,
+    "riskTolerance": 0.90
+  },
+  {
+    "id": "driver_balanced",
+    "name": "Balanced Style",
+    "consistency": 0.85,
+    "aggression": 0.75,
+    "tireManagement": 0.85,
+    "riskTolerance": 0.50
+  },
+  {
+    "id": "driver_conservative",
+    "name": "Conservative Style",
+    "consistency": 0.90,
+    "aggression": 0.40,
+    "tireManagement": 0.98,
+    "riskTolerance": 0.20
+  },
+  {
+    "id": "driver_consistent",
+    "name": "High Consistency Style",
+    "consistency": 0.98,
+    "aggression": 0.65,
+    "tireManagement": 0.90,
+    "riskTolerance": 0.10
+  },
+  {
+    "id": "driver_volatile",
+    "name": "Volatile Qualifier",
+    "consistency": 0.40,
+    "aggression": 0.99,
+    "tireManagement": 0.40,
+    "riskTolerance": 0.99
+  }
+]

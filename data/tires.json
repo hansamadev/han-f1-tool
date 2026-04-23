@@ -1,0 +1,47 @@
+[
+  {
+    "id": "soft",
+    "name": "C5 - Soft",
+    "basePaceAdvantage": -1.2,
+    "degradationRate": 0.08,
+    "alphaExponent": 0.15,
+    "optimalWindow": 10,
+    "maxLaps": 18
+  },
+  {
+    "id": "medium",
+    "name": "C3 - Medium",
+    "basePaceAdvantage": -0.4,
+    "degradationRate": 0.04,
+    "alphaExponent": 0.08,
+    "optimalWindow": 22,
+    "maxLaps": 35
+  },
+  {
+    "id": "hard",
+    "name": "C1 - Hard",
+    "basePaceAdvantage": 0.0,
+    "degradationRate": 0.02,
+    "alphaExponent": 0.04,
+    "optimalWindow": 40,
+    "maxLaps": 60
+  },
+  {
+    "id": "intermediate",
+    "name": "Intermediate Green",
+    "basePaceAdvantage": -0.5,
+    "degradationRate": 0.10,
+    "alphaExponent": 0.18,
+    "optimalWindow": 15,
+    "maxLaps": 25
+  },
+  {
+    "id": "wet",
+    "name": "Full Wet Blue",
+    "basePaceAdvantage": 1.5,
+    "degradationRate": 0.05,
+    "alphaExponent": 0.06,
+    "optimalWindow": 30,
+    "maxLaps": 60
+  }
+]

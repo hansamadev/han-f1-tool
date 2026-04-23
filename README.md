@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏎️ HanF1 Tool
 
-## Getting Started
+HanF1 Tool is a Formula 1 race strategy simulation and analysis platform. It is designed to help users test different race strategies, tire choices, pit stop decisions, and weather conditions using a simplified but structured physics-based model.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🎯 Purpose
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The goal of this project is to simulate F1 race scenarios and allow users to:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Test different pit strategies (1-stop, 2-stop, etc.)
+- Compare tire compounds and degradation behavior
+- Analyze race outcomes using Monte Carlo simulations
+- Understand risk vs performance trade-offs
+- Compare user strategy against optimal strategy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## ⚙️ Core Features (V1)
 
-To learn more about Next.js, take a look at the following resources:
+- 🧮 Unified weighted simulation model
+- 🔁 Monte Carlo race simulation (1000+ runs)
+- 📊 Lap time and tire degradation analysis
+- 📉 Position distribution results
+- 🧠 Optimal strategy benchmark system
+- 📈 Statistical confidence output (percentiles, variance)
+- 🌧️ Weather condition system (dry / rain)
+- 🛞 Tire compound simulation (soft / medium / hard / wet)
+- 🚨 Safety car probability system (track-based)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📊 Output & Analysis
 
-## Deploy on Vercel
+Each simulation provides:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Average finishing position
+- Risk score (variance-based)
+- Lap time evolution
+- Tire degradation curves
+- Strategy effectiveness report
+- Comparison vs optimal strategy
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## ⚠️ Current Status
+
+This project is currently in **early version (V1)**.
+
+It is functional but still under active development.
+
+Known limitations include:
+
+- Simplified physics model (no per-corner simulation)
+- Abstract opponent behavior model
+- Limited real-world data calibration
+- UI/UX improvements still in progress
+- Some advanced strategy AI systems are experimental
+
+---
+
+## 🧠 Design Philosophy
+
+- Keep simulation mathematically consistent
+- Avoid unnecessary complexity
+- Ensure deterministic and reproducible results
+- Focus on strategy understanding rather than perfect realism
+
+---
+
+## 🚧 Future Improvements
+
+Planned enhancements include:
+
+- Improved opponent strategy system
+- Better tire physics modeling
+- Expanded race report intelligence
+- Advanced scenario editor
+- Performance optimizations
+- UI/UX refinements
+
+---
+
+## 📌 Notes
+
+This is not a real-world F1 telemetry system.  
+It is a strategy simulation and decision-support tool designed for learning and analysis.
+
+---
+
+## 📄 License
+
+This project is currently unlicensed and in development.
